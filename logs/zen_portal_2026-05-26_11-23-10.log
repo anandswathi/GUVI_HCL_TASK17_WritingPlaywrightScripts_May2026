@@ -1,0 +1,719 @@
+2026-05-26 11:23:10 | INFO     | conftest                       | ======================================================================
+2026-05-26 11:23:10 | INFO     | conftest                       | Launching browser: chrome (headless=False)
+2026-05-26 11:23:11 | INFO     | conftest                       | Browser launched successfully: chrome
+2026-05-26 11:23:11 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:11 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:11 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:11 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:12 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:12 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:12 | INFO     | test_zen_portal_login          | TEST START : test_positive_valid_login_redirects_away_from_signin
+2026-05-26 11:23:12 | INFO     | test_zen_portal_login          | Trying login with valid email: swathianand0320@gmail.com
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Starting login process.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Entering email: swathianand0320@gmail.com
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Typing text: swathianand0320@gmail.com
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Typing text: *****************
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Login form submitted.
+2026-05-26 11:23:12 | INFO     | pages.login_page               | Waiting for URL to contain: dashboard
+2026-05-26 11:23:12 | INFO     | pages.login_page               | URL matched successfully.
+2026-05-26 11:23:12 | DEBUG    | pages.login_page               | Current URL: https://www.zenclass.in/dashboard
+2026-05-26 11:23:12 | INFO     | test_zen_portal_login          | Current URL after login : https://www.zenclass.in/dashboard
+2026-05-26 11:23:12 | INFO     | test_zen_portal_login          | PASS : Valid login redirected successfully.
+2026-05-26 11:23:12 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestSuccessfulLogin::test_positive_valid_login_redirects_away_from_signin
+2026-05-26 11:23:12 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:13 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:13 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:13 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:13 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:13 | INFO     | test_zen_portal_login          | TEST START : test_positive_dashboard_accessible_after_login
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Starting login process.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Entering email: swathianand0320@gmail.com
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Typing text: swathianand0320@gmail.com
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Typing text: *****************
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Login form submitted.
+2026-05-26 11:23:13 | INFO     | pages.login_page               | Waiting for URL to contain: dashboard
+2026-05-26 11:23:14 | INFO     | pages.login_page               | URL matched successfully.
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Checking if new launch popup is displayed.
+2026-05-26 11:23:14 | INFO     | test_zen_portal_login          | New launch popup displayed. Closing popup.
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Closing new launch popup.
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Clicking element: //button[@aria-label='Close popup']
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Waiting for element visibility.
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Element is visible.
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Element clicked successfully.
+2026-05-26 11:23:14 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/dashboard
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Login Status: True
+2026-05-26 11:23:14 | INFO     | test_zen_portal_login          | Dashboard accessible : True
+2026-05-26 11:23:14 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/dashboard
+2026-05-26 11:23:14 | INFO     | test_zen_portal_login          | Dashboard URL : https://www.zenclass.in/dashboard
+2026-05-26 11:23:14 | INFO     | test_zen_portal_login          | PASS : Dashboard accessible after successful login.
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Starting logout process.
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Opening profile dropdown.
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Clicking profile dropdown.
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Clicking element: //p[contains(@class,'avatar-profile-name')]
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Waiting for element visibility.
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Element is visible.
+2026-05-26 11:23:14 | INFO     | pages.dashboard_page           | Element clicked successfully.
+2026-05-26 11:23:15 | INFO     | pages.dashboard_page           | Clicking logout button.
+2026-05-26 11:23:15 | INFO     | pages.dashboard_page           | Clicking element: //div[contains(text(),'Log out')]
+2026-05-26 11:23:15 | INFO     | pages.dashboard_page           | Waiting for element visibility.
+2026-05-26 11:23:15 | INFO     | pages.dashboard_page           | Element is visible.
+2026-05-26 11:23:15 | INFO     | pages.dashboard_page           | Element clicked successfully.
+2026-05-26 11:23:15 | INFO     | pages.dashboard_page           | Waiting for URL to contain: login
+2026-05-26 11:23:15 | INFO     | pages.dashboard_page           | URL matched successfully.
+2026-05-26 11:23:15 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/login
+2026-05-26 11:23:15 | INFO     | pages.dashboard_page           | Logout successful. Current URL: https://www.zenclass.in/login
+2026-05-26 11:23:15 | INFO     | test_zen_portal_login          | Cleanup : Logout completed successfully.
+2026-05-26 11:23:15 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestSuccessfulLogin::test_positive_dashboard_accessible_after_login
+2026-05-26 11:23:15 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:15 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:15 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:15 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:15 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:16 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:16 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:16 | INFO     | test_zen_portal_login          | TEST START : test_negative_invalid_credentials_stay_on_login_page
+2026-05-26 11:23:16 | INFO     | test_zen_portal_login          | Trying login with invalid email : invalid_user@guvi.com
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Starting login process.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Entering email: invalid_user@guvi.com
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Typing text: invalid_user@guvi.com
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Typing text: *************
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Login form submitted.
+2026-05-26 11:23:16 | DEBUG    | pages.login_page               | Current URL: https://www.zenclass.in/login/
+2026-05-26 11:23:16 | INFO     | test_zen_portal_login          | Current URL after invalid login : https://www.zenclass.in/login/
+2026-05-26 11:23:16 | DEBUG    | pages.login_page               | Current URL: https://www.zenclass.in/login/
+2026-05-26 11:23:16 | DEBUG    | pages.login_page               | Is on login page: True
+2026-05-26 11:23:16 | INFO     | test_zen_portal_login          | PASS : Invalid credentials correctly blocked.
+2026-05-26 11:23:16 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestUnsuccessfulLogin::test_negative_invalid_credentials_stay_on_login_page
+2026-05-26 11:23:16 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:16 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:16 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:16 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:17 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:17 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:17 | INFO     | test_zen_portal_login          | TEST START : test_negative_empty_credentials_stay_on_login_page
+2026-05-26 11:23:17 | INFO     | test_zen_portal_login          | Trying login with empty email and password.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Starting login process.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Entering email: 
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Typing text: 
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Typing text: 
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Login form submitted.
+2026-05-26 11:23:17 | DEBUG    | pages.login_page               | Current URL: https://www.zenclass.in/login/
+2026-05-26 11:23:17 | DEBUG    | pages.login_page               | Is on login page: True
+2026-05-26 11:23:17 | INFO     | test_zen_portal_login          | PASS : Empty credentials correctly blocked.
+2026-05-26 11:23:17 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestUnsuccessfulLogin::test_negative_empty_credentials_stay_on_login_page
+2026-05-26 11:23:17 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:17 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:17 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:17 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:18 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:18 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:18 | INFO     | test_zen_portal_login          | TEST START : test_negative_valid_email_wrong_password
+2026-05-26 11:23:18 | INFO     | test_zen_portal_login          | Trying login with valid email : swathianand0320@gmail.com
+2026-05-26 11:23:18 | INFO     | test_zen_portal_login          | Using incorrect password.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Starting login process.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Entering email: swathianand0320@gmail.com
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Typing text: swathianand0320@gmail.com
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Typing text: *************
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Login form submitted.
+2026-05-26 11:23:18 | DEBUG    | pages.login_page               | Current URL: https://www.zenclass.in/login/
+2026-05-26 11:23:18 | DEBUG    | pages.login_page               | Is on login page: True
+2026-05-26 11:23:18 | INFO     | test_zen_portal_login          | PASS : Wrong password correctly blocked.
+2026-05-26 11:23:18 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestUnsuccessfulLogin::test_negative_valid_email_wrong_password
+2026-05-26 11:23:18 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:18 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:18 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:18 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:19 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:19 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:19 | INFO     | test_zen_portal_login          | TEST START : test_negative_whitespace_credentials_blocked
+2026-05-26 11:23:19 | INFO     | test_zen_portal_login          | Trying login using whitespace credentials.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Starting login process.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Entering email:      
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Typing text:      
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Typing text: *****
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Login form submitted.
+2026-05-26 11:23:19 | DEBUG    | pages.login_page               | Current URL: https://www.zenclass.in/login/
+2026-05-26 11:23:19 | DEBUG    | pages.login_page               | Is on login page: True
+2026-05-26 11:23:19 | INFO     | test_zen_portal_login          | PASS : Whitespace credentials correctly blocked.
+2026-05-26 11:23:19 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestUnsuccessfulLogin::test_negative_whitespace_credentials_blocked
+2026-05-26 11:23:19 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:19 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:19 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:19 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:20 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:20 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:20 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:20 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:20 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:20 | INFO     | test_zen_portal_login          | TEST START : test_positive_email_field_visible_and_enabled
+2026-05-26 11:23:20 | DEBUG    | pages.login_page               | Checking email field visibility.
+2026-05-26 11:23:20 | DEBUG    | pages.login_page               | Checking email field enabled state.
+2026-05-26 11:23:20 | INFO     | test_zen_portal_login          | Email field displayed : True
+2026-05-26 11:23:20 | INFO     | test_zen_portal_login          | Email field enabled : True
+2026-05-26 11:23:20 | INFO     | test_zen_portal_login          | PASS : Email field is visible and enabled.
+2026-05-26 11:23:20 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestInputFields::test_positive_email_field_visible_and_enabled
+2026-05-26 11:23:20 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:20 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:20 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:20 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:20 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:20 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:20 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:20 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:20 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:20 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:20 | INFO     | test_zen_portal_login          | TEST START : test_positive_password_field_visible_and_enabled
+2026-05-26 11:23:20 | DEBUG    | pages.login_page               | Checking password field visibility.
+2026-05-26 11:23:20 | DEBUG    | pages.login_page               | Checking password field enabled state.
+2026-05-26 11:23:20 | INFO     | test_zen_portal_login          | Password field displayed : True
+2026-05-26 11:23:20 | INFO     | test_zen_portal_login          | Password field enabled : True
+2026-05-26 11:23:20 | INFO     | test_zen_portal_login          | PASS : Password field is visible and enabled.
+2026-05-26 11:23:20 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestInputFields::test_positive_password_field_visible_and_enabled
+2026-05-26 11:23:20 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:21 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:21 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:21 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:21 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:21 | INFO     | test_zen_portal_login          | TEST START : test_positive_email_field_accepts_input
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Entering email: testuser@example.com
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Typing text: testuser@example.com
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Waiting for element to attach to DOM.
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Element attached successfully.
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Input value: testuser@example.com
+2026-05-26 11:23:21 | INFO     | test_zen_portal_login          | Email field value : testuser@example.com
+2026-05-26 11:23:21 | INFO     | test_zen_portal_login          | PASS : Email field accepts input correctly.
+2026-05-26 11:23:21 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestInputFields::test_positive_email_field_accepts_input
+2026-05-26 11:23:21 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:21 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:21 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:21 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:22 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:22 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:22 | INFO     | test_zen_portal_login          | TEST START : test_positive_password_field_accepts_input
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Typing text: ************
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Waiting for element to attach to DOM.
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Element attached successfully.
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Input value: TestPass@123
+2026-05-26 11:23:22 | INFO     | test_zen_portal_login          | Password value entered successfully.
+2026-05-26 11:23:22 | INFO     | test_zen_portal_login          | PASS : Password field accepts input correctly.
+2026-05-26 11:23:22 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestInputFields::test_positive_password_field_accepts_input
+2026-05-26 11:23:22 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:22 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:22 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:22 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:23 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:23 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:23 | INFO     | test_zen_portal_login          | TEST START: test_positive_submit_button_visible_and_enabled
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Entering email: testuser@example.com
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Typing text: testuser@example.com
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Typing text: ************
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:23 | DEBUG    | pages.login_page               | Checking Sign In button visibility.
+2026-05-26 11:23:23 | DEBUG    | pages.login_page               | Checking Sign In button enabled state.
+2026-05-26 11:23:23 | INFO     | test_zen_portal_login          | Sign In Button -> Visible: True, Enabled: True
+2026-05-26 11:23:23 | INFO     | test_zen_portal_login          | PASS: Sign In button is visible and enabled.
+2026-05-26 11:23:23 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestSubmitButton::test_positive_submit_button_visible_and_enabled
+2026-05-26 11:23:23 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:23 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:23 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:23 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:23 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:23 | INFO     | test_zen_portal_login          | TEST START: test_positive_submit_valid_credentials_succeeds
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Entering email: swathianand0320@gmail.com
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Typing text: swathianand0320@gmail.com
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Typing text: *****************
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:23 | INFO     | pages.login_page               | Waiting for URL to contain: dashboard
+2026-05-26 11:23:24 | INFO     | pages.login_page               | URL matched successfully.
+2026-05-26 11:23:24 | DEBUG    | pages.login_page               | Current URL: https://www.zenclass.in/dashboard
+2026-05-26 11:23:24 | INFO     | test_zen_portal_login          | Current URL after login: https://www.zenclass.in/dashboard
+2026-05-26 11:23:24 | INFO     | test_zen_portal_login          | PASS: Valid login successful.
+2026-05-26 11:23:24 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestSubmitButton::test_positive_submit_valid_credentials_succeeds
+2026-05-26 11:23:24 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:24 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:24 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:24 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:24 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:26 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:26 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:26 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:26 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:26 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:26 | INFO     | test_zen_portal_login          | TEST START: test_negative_submit_empty_fields_stays_on_page
+2026-05-26 11:23:26 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:26 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:26 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:26 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:26 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:26 | DEBUG    | pages.login_page               | Current URL: https://www.zenclass.in/login/
+2026-05-26 11:23:26 | DEBUG    | pages.login_page               | Is on login page: True
+2026-05-26 11:23:26 | INFO     | test_zen_portal_login          | PASS: Empty form submission blocked.
+2026-05-26 11:23:26 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestSubmitButton::test_negative_submit_empty_fields_stays_on_page
+2026-05-26 11:23:26 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:26 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:26 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:26 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:26 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:27 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:28 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:28 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:28 | INFO     | test_zen_portal_login          | TEST START: test_negative_submit_invalid_credentials_blocked
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Starting login process.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Entering email: invalid_user@guvi.com
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Typing text: invalid_user@guvi.com
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Typing text: *************
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Login form submitted.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Element text: *Invalid email!
+2026-05-26 11:23:28 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:38 | DEBUG    | pages.login_page               | No password error message found.
+2026-05-26 11:23:38 | INFO     | test_zen_portal_login          | Email Error: *Invalid email!
+2026-05-26 11:23:38 | DEBUG    | pages.login_page               | Current URL: https://www.zenclass.in/login/
+2026-05-26 11:23:38 | DEBUG    | pages.login_page               | Is on login page: True
+2026-05-26 11:23:38 | INFO     | test_zen_portal_login          | PASS: Invalid login correctly blocked.
+2026-05-26 11:23:38 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestSubmitButton::test_negative_submit_invalid_credentials_blocked
+2026-05-26 11:23:38 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:38 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:38 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:38 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:38 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:40 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:40 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:40 | INFO     | test_zen_portal_login          | TEST START: test_negative_submit_empty_email_and_password_shows_error
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Entering email: 
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Typing text: 
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Typing text: 
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:40 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:50 | DEBUG    | pages.login_page               | No email error message found.
+2026-05-26 11:23:50 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:50 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:50 | INFO     | pages.login_page               | Element text: Email and password required!
+2026-05-26 11:23:50 | INFO     | test_zen_portal_login          | Email Error: 
+2026-05-26 11:23:50 | INFO     | test_zen_portal_login          | Password Error: Email and password required!
+2026-05-26 11:23:50 | INFO     | test_zen_portal_login          | PASS: Empty field validation messages displayed.
+2026-05-26 11:23:50 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestSubmitButton::test_negative_submit_empty_email_and_password_shows_error
+2026-05-26 11:23:50 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:50 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:50 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:50 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:50 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:51 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:51 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:51 | INFO     | test_zen_portal_login          | TEST START: test_negative_submit_empty_email_filled_password_shows_error
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Entering email: 
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Typing text: 
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Typing text: ************
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Element text: Email required!
+2026-05-26 11:23:51 | INFO     | test_zen_portal_login          | Email Error: Email required!
+2026-05-26 11:23:51 | INFO     | test_zen_portal_login          | PASS: Email validation displayed successfully.
+2026-05-26 11:23:51 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestSubmitButton::test_negative_submit_empty_email_filled_password_shows_error
+2026-05-26 11:23:51 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:51 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:51 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:51 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:52 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:23:52 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:52 | INFO     | test_zen_portal_login          | TEST START: test_negative_submit_filled_email_empty_password_shows_error
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Entering email: testuser@example.com
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Typing text: testuser@example.com
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Typing text: 
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Element text: Password required!
+2026-05-26 11:23:52 | INFO     | test_zen_portal_login          | Password Error: Password required!
+2026-05-26 11:23:52 | INFO     | test_zen_portal_login          | PASS: Password validation displayed successfully.
+2026-05-26 11:23:52 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestSubmitButton::test_negative_submit_filled_email_empty_password_shows_error
+2026-05-26 11:23:52 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:52 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:52 | INFO     | conftest                       | Validating login credentials.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Starting login process.
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Entering email: swathianand0320@gmail.com
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Typing text: swathianand0320@gmail.com
+2026-05-26 11:23:52 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Typing text: *****************
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Login form submitted.
+2026-05-26 11:23:53 | INFO     | pages.login_page               | Waiting for URL to contain: dashboard
+2026-05-26 11:23:54 | INFO     | pages.login_page               | URL matched successfully.
+2026-05-26 11:23:54 | INFO     | conftest                       | Login successful. URL=https://www.zenclass.in/dashboard
+2026-05-26 11:23:54 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:54 | INFO     | test_zen_portal_login          | TEST START: test_positive_logout_redirects_to_login_page
+2026-05-26 11:23:54 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/dashboard
+2026-05-26 11:23:54 | INFO     | test_zen_portal_login          | Dashboard URL before logout: https://www.zenclass.in/dashboard
+2026-05-26 11:23:54 | INFO     | pages.dashboard_page           | Checking if new launch popup is displayed.
+2026-05-26 11:23:54 | INFO     | test_zen_portal_login          | Popup detected. Closing popup.
+2026-05-26 11:23:54 | INFO     | pages.dashboard_page           | Closing new launch popup.
+2026-05-26 11:23:54 | INFO     | pages.dashboard_page           | Clicking element: //button[@aria-label='Close popup']
+2026-05-26 11:23:54 | INFO     | pages.dashboard_page           | Waiting for element visibility.
+2026-05-26 11:23:54 | INFO     | pages.dashboard_page           | Element is visible.
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Element clicked successfully.
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Starting logout process.
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Opening profile dropdown.
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Clicking profile dropdown.
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Clicking element: //p[contains(@class,'avatar-profile-name')]
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Waiting for element visibility.
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Element is visible.
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Element clicked successfully.
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Clicking logout button.
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Clicking element: //div[contains(text(),'Log out')]
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Waiting for element visibility.
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Element is visible.
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Element clicked successfully.
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Waiting for URL to contain: login
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | URL matched successfully.
+2026-05-26 11:23:55 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/login
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Logout successful. Current URL: https://www.zenclass.in/login
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Waiting for URL to contain: login
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | URL matched successfully.
+2026-05-26 11:23:55 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/login
+2026-05-26 11:23:55 | INFO     | test_zen_portal_login          | URL after logout: https://www.zenclass.in/login
+2026-05-26 11:23:55 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/login
+2026-05-26 11:23:55 | INFO     | pages.dashboard_page           | Logout Status: True
+2026-05-26 11:23:55 | INFO     | test_zen_portal_login          | PASS: Logout redirected user to login page.
+2026-05-26 11:23:55 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestLogout::test_positive_logout_redirects_to_login_page
+2026-05-26 11:23:56 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:23:56 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:23:56 | INFO     | conftest                       | Validating login credentials.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Starting login process.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Entering email: swathianand0320@gmail.com
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Typing text: swathianand0320@gmail.com
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Typing text: *****************
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Login form submitted.
+2026-05-26 11:23:56 | INFO     | pages.login_page               | Waiting for URL to contain: dashboard
+2026-05-26 11:23:57 | INFO     | pages.login_page               | URL matched successfully.
+2026-05-26 11:23:57 | INFO     | conftest                       | Login successful. URL=https://www.zenclass.in/dashboard
+2026-05-26 11:23:57 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:23:57 | INFO     | test_zen_portal_login          | TEST START: test_positive_dashboard_inaccessible_after_logout
+2026-05-26 11:23:57 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/dashboard
+2026-05-26 11:23:57 | INFO     | test_zen_portal_login          | Dashboard URL before logout: https://www.zenclass.in/dashboard
+2026-05-26 11:23:57 | INFO     | pages.dashboard_page           | Checking if new launch popup is displayed.
+2026-05-26 11:23:57 | INFO     | test_zen_portal_login          | Popup detected. Closing popup.
+2026-05-26 11:23:57 | INFO     | pages.dashboard_page           | Closing new launch popup.
+2026-05-26 11:23:57 | INFO     | pages.dashboard_page           | Clicking element: //button[@aria-label='Close popup']
+2026-05-26 11:23:57 | INFO     | pages.dashboard_page           | Waiting for element visibility.
+2026-05-26 11:23:57 | INFO     | pages.dashboard_page           | Element is visible.
+2026-05-26 11:23:59 | INFO     | pages.dashboard_page           | Element clicked successfully.
+2026-05-26 11:23:59 | INFO     | pages.dashboard_page           | Starting logout process.
+2026-05-26 11:23:59 | INFO     | pages.dashboard_page           | Opening profile dropdown.
+2026-05-26 11:23:59 | INFO     | pages.dashboard_page           | Clicking profile dropdown.
+2026-05-26 11:23:59 | INFO     | pages.dashboard_page           | Clicking element: //p[contains(@class,'avatar-profile-name')]
+2026-05-26 11:23:59 | INFO     | pages.dashboard_page           | Waiting for element visibility.
+2026-05-26 11:23:59 | INFO     | pages.dashboard_page           | Element is visible.
+2026-05-26 11:23:59 | INFO     | pages.dashboard_page           | Element clicked successfully.
+2026-05-26 11:23:59 | INFO     | pages.dashboard_page           | Clicking logout button.
+2026-05-26 11:23:59 | INFO     | pages.dashboard_page           | Clicking element: //div[contains(text(),'Log out')]
+2026-05-26 11:23:59 | INFO     | pages.dashboard_page           | Waiting for element visibility.
+2026-05-26 11:23:59 | INFO     | pages.dashboard_page           | Element is visible.
+2026-05-26 11:24:00 | INFO     | pages.dashboard_page           | Element clicked successfully.
+2026-05-26 11:24:00 | INFO     | pages.dashboard_page           | Waiting for URL to contain: login
+2026-05-26 11:24:00 | INFO     | pages.dashboard_page           | URL matched successfully.
+2026-05-26 11:24:00 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/login
+2026-05-26 11:24:00 | INFO     | pages.dashboard_page           | Logout successful. Current URL: https://www.zenclass.in/login
+2026-05-26 11:24:00 | INFO     | test_zen_portal_login          | User logged out successfully.
+2026-05-26 11:24:00 | INFO     | test_zen_portal_login          | Trying to access dashboard after logout.
+2026-05-26 11:24:00 | INFO     | pages.dashboard_page           | Opening URL: https://www.zenclass.in/dashboard
+2026-05-26 11:24:00 | INFO     | pages.dashboard_page           | Waiting for URL to contain: login
+2026-05-26 11:24:00 | INFO     | pages.dashboard_page           | URL matched successfully.
+2026-05-26 11:24:00 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/login
+2026-05-26 11:24:00 | INFO     | test_zen_portal_login          | Final URL after reopening dashboard: https://www.zenclass.in/login
+2026-05-26 11:24:00 | INFO     | test_zen_portal_login          | PASS: Dashboard inaccessible after logout.
+2026-05-26 11:24:00 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestLogout::test_positive_dashboard_inaccessible_after_logout
+2026-05-26 11:24:00 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:24:00 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:24:00 | INFO     | conftest                       | Validating login credentials.
+2026-05-26 11:24:00 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:24:00 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Starting login process.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Entering email: swathianand0320@gmail.com
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Typing text: swathianand0320@gmail.com
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Typing text: *****************
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Login form submitted.
+2026-05-26 11:24:01 | INFO     | pages.login_page               | Waiting for URL to contain: dashboard
+2026-05-26 11:24:02 | INFO     | pages.login_page               | URL matched successfully.
+2026-05-26 11:24:02 | INFO     | conftest                       | Login successful. URL=https://www.zenclass.in/dashboard
+2026-05-26 11:24:02 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:24:02 | INFO     | test_zen_portal_login          | TEST START: test_negative_session_cleared_after_logout
+2026-05-26 11:24:02 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/dashboard
+2026-05-26 11:24:02 | INFO     | pages.dashboard_page           | Login Status: True
+2026-05-26 11:24:02 | INFO     | test_zen_portal_login          | User logged in before logout: True
+2026-05-26 11:24:02 | INFO     | pages.dashboard_page           | Checking if new launch popup is displayed.
+2026-05-26 11:24:02 | INFO     | test_zen_portal_login          | Popup detected. Closing popup.
+2026-05-26 11:24:02 | INFO     | pages.dashboard_page           | Closing new launch popup.
+2026-05-26 11:24:02 | INFO     | pages.dashboard_page           | Clicking element: //button[@aria-label='Close popup']
+2026-05-26 11:24:02 | INFO     | pages.dashboard_page           | Waiting for element visibility.
+2026-05-26 11:24:02 | INFO     | pages.dashboard_page           | Element is visible.
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Element clicked successfully.
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Starting logout process.
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Opening profile dropdown.
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Clicking profile dropdown.
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Clicking element: //p[contains(@class,'avatar-profile-name')]
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Waiting for element visibility.
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Element is visible.
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Element clicked successfully.
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Clicking logout button.
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Clicking element: //div[contains(text(),'Log out')]
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Waiting for element visibility.
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Element is visible.
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Element clicked successfully.
+2026-05-26 11:24:04 | INFO     | pages.dashboard_page           | Waiting for URL to contain: login
+2026-05-26 11:24:05 | INFO     | pages.dashboard_page           | URL matched successfully.
+2026-05-26 11:24:05 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/login
+2026-05-26 11:24:05 | INFO     | pages.dashboard_page           | Logout successful. Current URL: https://www.zenclass.in/login
+2026-05-26 11:24:05 | INFO     | pages.dashboard_page           | Waiting for URL to contain: login
+2026-05-26 11:24:05 | INFO     | pages.dashboard_page           | URL matched successfully.
+2026-05-26 11:24:05 | DEBUG    | pages.dashboard_page           | Current URL: https://www.zenclass.in/login
+2026-05-26 11:24:09 | INFO     | pages.dashboard_page           | Login Status: False
+2026-05-26 11:24:09 | INFO     | test_zen_portal_login          | User logged in after logout: False
+2026-05-26 11:24:09 | INFO     | test_zen_portal_login          | PASS: Session cleared successfully after logout.
+2026-05-26 11:24:09 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestLogout::test_negative_session_cleared_after_logout
+2026-05-26 11:24:09 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:24:09 | INFO     | conftest                       | Closing browser session.
+2026-05-26 11:24:09 | INFO     | conftest                       | ======================================================================

@@ -1,0 +1,40 @@
+2026-05-26 11:22:43 | INFO     | conftest                       | ======================================================================
+2026-05-26 11:22:43 | INFO     | conftest                       | Launching browser: chrome (headless=False)
+2026-05-26 11:22:44 | INFO     | conftest                       | Browser launched successfully: chrome
+2026-05-26 11:22:44 | INFO     | conftest                       | New browser context and page created.
+2026-05-26 11:22:44 | INFO     | conftest                       | Opening login page.
+2026-05-26 11:22:44 | INFO     | pages.login_page               | Opening Zen Portal login page.
+2026-05-26 11:22:44 | INFO     | pages.login_page               | Opening URL: https://www.zenclass.in/login/
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Login page opened successfully.
+2026-05-26 11:22:45 | INFO     | conftest                       | Login page ready. URL=https://www.zenclass.in/login/
+2026-05-26 11:22:45 | DEBUG    | utils.screenshot               | Screenshot folder ready: C:\Users\Swathi Anand\PycharmProjects\GUVI_HCL_TASK17_WritingPlaywrightScripts_May2026\utils\..\screenshots
+2026-05-26 11:22:45 | INFO     | test_zen_portal_login          | TEST START: test_negative_submit_empty_email_and_password_shows_error
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Entering email: 
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Typing text: 
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Entering password: ******
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Typing text: 
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Text entered successfully.
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Clicking Sign In button.
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Clicking element: //button[contains(text(),'Sign in')]
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Element clicked successfully.
+2026-05-26 11:22:45 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:22:55 | DEBUG    | pages.login_page               | No email error message found.
+2026-05-26 11:22:55 | INFO     | pages.login_page               | Waiting for element visibility.
+2026-05-26 11:22:55 | INFO     | pages.login_page               | Element is visible.
+2026-05-26 11:22:55 | INFO     | pages.login_page               | Element text: Email and password required!
+2026-05-26 11:22:55 | INFO     | test_zen_portal_login          | Email Error: 
+2026-05-26 11:22:55 | INFO     | test_zen_portal_login          | Password Error: Email and password required!
+2026-05-26 11:22:55 | INFO     | test_zen_portal_login          | PASS: Empty field validation messages displayed.
+2026-05-26 11:22:55 | INFO     | conftest                       | PASSED : tests/test_zen_portal_login.py::TestSubmitButton::test_negative_submit_empty_email_and_password_shows_error
+2026-05-26 11:22:55 | INFO     | conftest                       | Page and browser context closed.
+2026-05-26 11:22:55 | INFO     | conftest                       | Closing browser session.
+2026-05-26 11:22:55 | INFO     | conftest                       | ======================================================================

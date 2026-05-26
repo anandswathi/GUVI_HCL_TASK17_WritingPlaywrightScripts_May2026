@@ -1,0 +1,23 @@
+{
+  "URL": {
+    "base_url"  : "https://www.zenclass.in/",
+    "login_url" : "https://www.zenclass.in/login/"
+  },
+  "LOGIN CREDENTIALS": {
+    "valid_email"     : "${ZEN_USERNAME}",
+    "valid_password"  : "${ZEN_PASSWORD}",
+    "dummy_email"     : "testuser@example.com",
+    "dummy_password"  : "TestPass@123",
+    "invalid_email"   : "invalid_user@guvi.com",
+    "invalid_password": "WrongPass@999"
+  },
+  "DEFAULT": {
+    "browser"          : "chrome",
+    "headless"         : false,
+    "blank_spaces"     : "     ",
+    "dropdown_wait"    : 500,
+    "timeout_interval" : 2000,
+    "timeout"          : 10000,
+    "slow_mo"          : 0
+  }
+}
